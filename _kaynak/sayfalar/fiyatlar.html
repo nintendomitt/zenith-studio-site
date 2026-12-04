@@ -1,0 +1,90 @@
+<section class="page-hero wrap">
+  <p class="label">Fiyatlar</p>
+  <h1>Sana uyan <em>paketi</em> seç.</h1>
+  <p class="lead">Zénith Studio Güzelbahçe ders fiyatları: tek ders ya da paket, grup ya da birebir. Derslerini paketine göre uygulamadan ayarlarsın.</p>
+  <i class="fig f3 page-hero__fig" aria-hidden="true"></i>
+</section>
+
+<section class="section--tight">
+  <div class="wrap">
+    <div class="price-grid">
+      <article class="price reveal">
+        <div class="price__head">
+          <div>
+            <h2>Grup</h2>
+            <p>En fazla 3 kişilik dersler</p>
+          </div>
+          <i class="fig f2" aria-hidden="true"></i>
+        </div>
+        <table>
+          {{fiyat_grup}}
+        </table>
+        <div class="price__foot"><a class="btn btn--ink" href="{{wa_link}}" target="_blank" rel="noopener">Grup dersi al</a></div>
+      </article>
+
+      <article class="price price--feature reveal reveal-d1">
+        <div class="price__head">
+          <div>
+            <h2>Birebir</h2>
+            <p>Sana özel dersler · hamile pilatesi dahil</p>
+          </div>
+          <i class="fig f5" aria-hidden="true"></i>
+        </div>
+        <table>
+          {{fiyat_birebir}}
+        </table>
+        <div class="price__foot"><a class="btn btn--lime" href="{{wa_link}}" target="_blank" rel="noopener">Birebir ders al</a></div>
+      </article>
+    </div>
+    <p class="vat">Fiyatlara KDV dahil değildir.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="label">Randevu</p>
+      <h2>Paketin hazır, <em>saatini</em> sen seç.</h2>
+      <p class="lead">Paketini aldıktan sonra Zénith Studio uygulamasına tanımlarız. Grup ya da birebir derslerini oradan, sana uyan saate ayarlarsın.</p>
+      <ul class="ticks">
+        <li>Uygun saatleri görüp seçersin</li>
+        <li>Planın değişirse dersini güncellersin</li>
+        <li>Derslerini kolayca takip edersin</li>
+      </ul>
+      <a class="btn btn--ink" href="{{wa_link}}" target="_blank" rel="noopener">{{icon_app}} Uygulamaya kayıt ol</a>
+    </div>
+    <div class="reveal reveal-d1" style="display:grid; gap:14px">
+      <div class="note-box"><i class="fig f4" aria-hidden="true"></i><p><strong>Meditopia Wellness Pass</strong> üyeliğinle grup derslerimize katılabilirsin.</p></div>
+      <div class="note-box"><i class="fig f3" aria-hidden="true"></i><p><strong>Bowliva</strong>'da Zénith üyelerine %10 indirim: uygulamadaki üyeliğini göstermen yeterli.</p></div>
+      <div class="split__media split__media--wide"><img src="assets/img/mat-logo-800.webp" alt="Zénith studio logolu pilates matı" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section--paper">
+  <div class="wrap split">
+    <div class="reveal">
+      <p class="label">Sık sorulanlar</p>
+      <h2>Aklına <em>takılan</em> var mı?</h2>
+      <a class="btn btn--line" href="iletisim.html">Bize sor</a>
+    </div>
+    <div class="faq reveal reveal-d1">
+      <details open>
+        <summary>Paketimi nasıl kullanıyorum?</summary>
+        <p>Paketindeki dersleri Zénith Studio uygulamasından, sana uyan günlere ve saatlere ayarlarsın.</p>
+      </details>
+      <details>
+        <summary>Hamile pilatesi hangi pakette?</summary>
+        <p>Hamile pilatesi birebir verilir; birebir paketlerden birini seçebilirsin. Başlamadan önce doktorunun onayını almanı isteriz.</p>
+      </details>
+      <details>
+        <summary>Deneme dersi var mı?</summary>
+        <p>Deneme dersimiz yok; paket almadan tek ders satın alabilirsin. Grupta tek ders {{grup_tek}}, birebirde {{birebir_tek}} (KDV hariç). Sana uyan saati ayarlamak için WhatsApp'tan yazman yeterli.</p>
+      </details>
+      <details>
+        <summary>MultiSport kartı geçerli mi?</summary>
+        <p>Hayır, MultiSport kartıyla ders alınamıyor. Meditopia Wellness Pass üyeliğin grup derslerinde geçerli.</p>
+      </details>
+    </div>
+  </div>
+</section>

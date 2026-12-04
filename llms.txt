@@ -1,0 +1,31 @@
+# Zénith Studio (Zenith Studio)
+
+> Güzelbahçe / İzmir'de pilates stüdyosu. Reformer pilates, mat pilates, birebir hamile pilatesi ve fonksiyonel antrenman. Grup derslerinde en fazla 3 kişi; birebir ders de var. Randevular stüdyonun uygulamasından, alınan pakete göre.
+
+## Temel bilgiler
+- Adres: Maltepe Mah., Mithatpaşa Cd. No:197, Kat 1, Daire 4, 35310 Güzelbahçe / İzmir
+- Telefon ve WhatsApp: 0534 840 24 90
+- Instagram: @zenithstudio88 (https://www.instagram.com/zenithstudio88/)
+- Çalışma saatleri: Pazartesi – Cuma 08:00–21:00; Cumartesi 10:00–17:00; Pazar kapalı
+- Google Haritalar: https://www.google.com/maps/place/Zenith+Studio/@38.3799316,26.9073849,17z/data=!4m6!3m5!1s0x14bbc368dcc3b325:0x21e84dcfd80ed86a!8m2!3d38.3799316!4d26.9073849
+- Eğitmenler: Ecem, Gizem, Elif
+
+## Dersler
+- Reformer pilates
+- Mat pilates
+- Hamile pilatesi
+- Fonksiyonel antrenman
+- Hamile pilatesi yalnız birebir verilir; başlamadan önce doktor onayı istenir.
+
+## Fiyatlar (KDV hariç, Türk lirası)
+- Grup (en fazla 3 kişi): Tek ders 1.000 ₺; 8 ders 6.000 ₺ (ders başı 750 ₺); 10 ders 7.250 ₺ (ders başı 725 ₺)
+- Birebir: Tek ders 1.500 ₺; 8 ders 9.000 ₺ (ders başı 1.125 ₺); 10 ders 11.000 ₺ (ders başı 1.100 ₺)
+- Deneme dersi yoktur; paket almadan tek ders satın alınabilir.
+- MultiSport kartı geçerli değildir. Meditopia Wellness Pass üyeliği grup derslerinde geçerlidir. Bowliva'da Zénith üyelerine %10 indirim vardır.
+
+## Sayfalar
+- [Ana sayfa](index.html)
+- [Dersler](dersler.html)
+- [Eğitmenler ve stüdyo](ekip.html)
+- [Fiyatlar](fiyatlar.html)
+- [İletişim ve yol tarifi](iletisim.html)

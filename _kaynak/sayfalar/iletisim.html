@@ -1,0 +1,97 @@
+<section class="page-hero wrap">
+  <p class="label">İletişim</p>
+  <h1>Bizimle <em>iletişime geç.</em></h1>
+  <p class="lead">Güzelbahçe'de Mithatpaşa Caddesi üzerindeyiz. Ders, paket ya da saat; ne sormak istersen yaz, sana uygun dersi birlikte planlayalım.</p>
+  <i class="fig f5 page-hero__fig" aria-hidden="true"></i>
+</section>
+
+<section class="section--tight">
+  <div class="wrap contact">
+    <div class="info-list reveal">
+      <a class="info" href="{{harita}}" target="_blank" rel="noopener">
+        <span class="info__icon">{{icon_pin}}</span>
+        <div><h3>Adres</h3><p>{{adres_1}}<br>{{adres_2}}</p></div>
+      </a>
+      <a class="info" href="tel:{{tel_link}}">
+        <span class="info__icon">{{icon_tel}}</span>
+        <div><h3>Telefon</h3><p>{{telefon}}</p></div>
+      </a>
+      <a class="info" href="{{wa_link}}" target="_blank" rel="noopener">
+        <span class="info__icon">{{icon_wa}}</span>
+        <div><h3>WhatsApp</h3><p>Hemen yaz, birlikte planlayalım</p></div>
+      </a>
+      <a class="info" href="{{instagram}}" target="_blank" rel="noopener">
+        <span class="info__icon">{{icon_ig}}</span>
+        <div><h3>Instagram</h3><p>{{insta_ad}}</p></div>
+      </a>
+      <div class="info">
+        <span class="info__icon">{{icon_clock}}</span>
+        <div>
+          <h3>Çalışma saatleri</h3>
+          <table class="hours">
+            <tr data-day="1,2,3,4,5"><td>Pazartesi – Cuma</td><td>08:00 – 21:00</td></tr>
+            <tr data-day="6"><td>Cumartesi</td><td>10:00 – 17:00</td></tr>
+            <tr data-day="0"><td>Pazar</td><td>Kapalı</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+
+    <form class="form reveal reveal-d1" id="wa-form" data-wa="{{wa}}">
+      <p class="label">Hızlı mesaj</p>
+      <h2>Sana <em>uygun</em> dersi bulalım.</h2>
+      <div class="field">
+        <label for="ad">Adın</label>
+        <input id="ad" name="ad" type="text" autocomplete="given-name" placeholder="Adın soyadın">
+      </div>
+      <div class="field">
+        <label>İlgilendiğin ders</label>
+        <div class="chips-input">
+          <input type="checkbox" id="d1" name="ders" value="Reformer pilates"><label for="d1">Reformer</label>
+          <input type="checkbox" id="d2" name="ders" value="Mat pilates"><label for="d2">Mat</label>
+          <input type="checkbox" id="d3" name="ders" value="Hamile pilatesi"><label for="d3">Hamile</label>
+          <input type="checkbox" id="d4" name="ders" value="Fonksiyonel antrenman"><label for="d4">Fonksiyonel</label>
+        </div>
+      </div>
+      <div class="field-row">
+        <div class="field">
+          <label for="tur">Ders türü</label>
+          <select id="tur" name="tur">
+            <option value="">Seç</option>
+            <option>Grup</option>
+            <option>Birebir</option>
+            <option>Henüz bilmiyorum</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="zaman">Sana uyan zaman</label>
+          <select id="zaman" name="zaman">
+            <option value="">Seç</option>
+            <option>Sabah</option>
+            <option>Öğlen</option>
+            <option>Akşam</option>
+            <option>Cumartesi</option>
+          </select>
+        </div>
+      </div>
+      <div class="field">
+        <label for="not">Notun</label>
+        <textarea id="not" name="not" placeholder="Hedefin, varsa sakatlığın ya da sorun"></textarea>
+      </div>
+      <button class="btn btn--lime" type="submit">{{icon_wa}} WhatsApp'tan gönder</button>
+      <p class="form__hint">Mesajın WhatsApp'ta hazır açılır; gönder tuşuna basman yeterli.</p>
+    </form>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="map reveal">
+      <iframe title="Zénith Studio konumu" src="https://www.google.com/maps?q=Zenith+Studio,+Mithatpa%C5%9Fa+Cd.+No:197,+G%C3%BCzelbah%C3%A7e,+%C4%B0zmir&z=16&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+    <div class="map-bar reveal">
+      <p class="lead" style="margin:0">Mithatpaşa Caddesi üzerinde, binanın 1. katında, 4 numaralı daire.</p>
+      <a class="btn btn--ink" href="{{harita}}" target="_blank" rel="noopener">{{icon_pin}} Yol tarifi al</a>
+    </div>
+  </div>
+</section>
