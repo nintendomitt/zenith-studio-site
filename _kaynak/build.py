@@ -14,7 +14,7 @@ import re, json
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "_kaynak" / "sayfalar"
 
-SITE_URL = ""  # ör. "https://zenithstudio.com.tr" — domain bağlanınca doldur
+SITE_URL = "https://zenithstudio.info"
 
 BILGI = {
     "ad": "Zénith Studio",

@@ -24,8 +24,8 @@
 - MultiSport kartı geçerli değildir. Meditopia Wellness Pass üyeliği grup derslerinde geçerlidir. Bowliva'da Zénith üyelerine %10 indirim vardır.
 
 ## Sayfalar
-- [Ana sayfa](index.html)
-- [Dersler](dersler.html)
-- [Eğitmenler ve stüdyo](ekip.html)
-- [Fiyatlar](fiyatlar.html)
-- [İletişim ve yol tarifi](iletisim.html)
+- [Ana sayfa](https://zenithstudio.info/index.html)
+- [Dersler](https://zenithstudio.info/dersler.html)
+- [Eğitmenler ve stüdyo](https://zenithstudio.info/ekip.html)
+- [Fiyatlar](https://zenithstudio.info/fiyatlar.html)
+- [İletişim ve yol tarifi](https://zenithstudio.info/iletisim.html)
