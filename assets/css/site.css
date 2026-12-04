@@ -213,6 +213,7 @@ h1 em, h2 em, h3 em, .display em { font-style: italic; }
   width: max-content;
   animation: ticker 38s linear infinite;
 }
+.ticker__track.is-js { animation: none; will-change: transform; }
 .ticker__group { display: flex; align-items: center; flex: none; }
 .ticker__item {
   display: inline-flex;

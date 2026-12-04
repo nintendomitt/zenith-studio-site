@@ -27,13 +27,46 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  // Kayan şerit: içeriği bir kez çoğalt ki döngü kesintisiz olsun
+  // Kayan şerit: ekranı dolduracak kadar çoğalt, tam bir grup boyu kaydır (geniş ekranda boşluk kalmaz)
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var tickers = [];
   document.querySelectorAll('.ticker__track').forEach(function (track) {
     var group = track.querySelector('.ticker__group');
-    if (!group) return;
-    var clone = group.cloneNode(true);
-    clone.setAttribute('aria-hidden', 'true');
-    track.appendChild(clone);
+    if (group) tickers.push({ track: track, group: group, anim: null, w: 0 });
+  });
+  function fillTickers() {
+    tickers.forEach(function (t) {
+      var w = t.group.getBoundingClientRect().width;
+      if (!w) return;
+      var need = Math.ceil(t.track.parentElement.clientWidth / w) + 1;
+      for (var i = t.track.children.length; i < Math.max(need, 2); i++) {
+        var clone = t.group.cloneNode(true);
+        clone.setAttribute('aria-hidden', 'true');
+        t.track.appendChild(clone);
+      }
+      if (reduceMotion || !t.track.animate || Math.abs(w - t.w) < 0.5) return;
+      var progress = 0;
+      if (t.anim && t.anim.effect) {
+        var d = t.anim.effect.getTiming().duration;
+        progress = ((t.anim.currentTime || 0) % d) / d;
+        t.anim.cancel();
+      }
+      t.w = w;
+      t.track.classList.add('is-js');
+      var dur = w / 36 * 1000; // saniyede 36 piksel
+      t.anim = t.track.animate(
+        [{ transform: 'translate3d(0,0,0)' }, { transform: 'translate3d(' + (-w) + 'px,0,0)' }],
+        { duration: dur, iterations: Infinity, easing: 'linear' }
+      );
+      t.anim.currentTime = progress * dur;
+    });
+  }
+  fillTickers();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fillTickers);
+  var tickerTimer;
+  window.addEventListener('resize', function () {
+    clearTimeout(tickerTimer);
+    tickerTimer = setTimeout(fillTickers, 150);
   });
 
   // Görünme efekti

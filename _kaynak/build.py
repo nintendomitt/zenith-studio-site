@@ -124,7 +124,7 @@ def head(fname, title, desc):
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/css/site.css?v=1">
+  <link rel="stylesheet" href="assets/css/site.css?v=2">
 </head>"""
 
 
@@ -187,8 +187,8 @@ def footer():
     <div>
       <h4>Saatler</h4>
       <ul>
-        <li>Pazartesi – Cuma · 08:00–21:00</li>
-        <li>Cumartesi · 10:00–17:00</li>
+        <li>Pazartesi – Cuma · 09:00–21:00</li>
+        <li>Cumartesi · 10:00–14:00</li>
         <li>Pazar · Kapalı</li>
       </ul>
     </div>
@@ -209,7 +209,7 @@ def footer():
   </div>
 </footer>
 <a class="wa-float" href="{wa_link()}" target="_blank" rel="noopener" aria-label="WhatsApp'tan yaz">{ICON['wa']}</a>
-<script src="assets/js/site.js?v=1" defer></script>
+<script src="assets/js/site.js?v=2" defer></script>
 </body>
 </html>
 """
@@ -218,8 +218,8 @@ def footer():
 LAT, LNG = 38.3799316, 26.9073849
 MAPS_CID = int("21e84dcfd80ed86a", 16)  # Google Haritalar kaydı
 SAATLER = [  # (gün adları, schema günleri, açılış, kapanış)
-    ("Pazartesi – Cuma", ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "08:00", "21:00"),
-    ("Cumartesi", ["Saturday"], "10:00", "17:00"),
+    ("Pazartesi – Cuma", ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "09:00", "21:00"),
+    ("Cumartesi", ["Saturday"], "10:00", "14:00"),
 ]
 
 
