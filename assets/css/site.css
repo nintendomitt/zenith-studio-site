@@ -813,9 +813,73 @@ a.info:hover { border-color: var(--olive); transform: translateY(-2px); }
   .hero__img img { transform: none; }
 }
 
+/* ---------- Blog yazıları ---------- */
+.crumbs {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 8px;
+  padding-top: clamp(26px, 4vw, 44px);
+  font-size: 12px; letter-spacing: .06em;
+}
+.crumbs a { color: inherit; text-decoration: none; opacity: .65; }
+.crumbs a:hover { opacity: 1; }
+.crumbs > span[aria-hidden] { opacity: .35; }
+.crumbs > span[aria-current] { opacity: .9; }
+.post-head {
+  display: grid; grid-template-columns: 1.15fr .85fr; align-items: center;
+  gap: clamp(28px, 5vw, 72px);
+  padding-block: clamp(24px, 4vw, 44px) clamp(40px, 6vw, 80px);
+}
+.post-head h1 { font-size: clamp(40px, 5.2vw, 76px); line-height: 1.02; max-width: 12em; margin: 0 0 .35em; }
+.post-meta { margin: 22px 0 0; font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; opacity: .65; }
+.post-head__media { margin: 0; border-radius: var(--radius); overflow: hidden; aspect-ratio: 4 / 5; }
+.post-head__media img { width: 100%; height: 100%; object-fit: cover; }
+.prose { max-width: 720px; font-size: 17px; line-height: 1.8; padding-bottom: clamp(40px, 6vw, 72px); }
+.prose > :first-child { margin-top: 0; }
+.prose h2 { font-size: clamp(30px, 3.4vw, 44px); line-height: 1.1; margin: 1.8em 0 .5em; }
+.prose h3 { font-size: clamp(24px, 2.4vw, 30px); line-height: 1.15; margin: 1.5em 0 .4em; }
+.prose p { margin: 0 0 1.1em; }
+.prose ul, .prose ol { margin: 0 0 1.3em; padding-left: 1.25em; }
+.prose li { margin-bottom: .5em; }
+.prose li::marker { color: var(--olive); }
+.prose strong { font-weight: 500; }
+.prose a { color: inherit; text-decoration-color: var(--lime-strong); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+.prose a:hover { text-decoration-color: currentColor; }
+.prose .note-box { margin: 1.8em 0; font-size: 15.5px; line-height: 1.7; }
+.prose .faq { margin-top: 1em; }
+.prose .faq details p { font-size: 15.5px; }
+.prose table { width: 100%; border-collapse: collapse; margin: 1.2em 0 1.8em; font-size: 15px; line-height: 1.55; }
+.prose th, .prose td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+.prose thead th { background: var(--paper); font-weight: 500; }
+.post-cta-wrap { padding-bottom: clamp(48px, 7vw, 96px); }
+.post-cta {
+  background: var(--lime); border-radius: var(--radius);
+  padding: clamp(28px, 4vw, 52px);
+  display: grid; grid-template-columns: 1.3fr auto; align-items: end; gap: 24px 40px;
+}
+.post-cta h2 { font-size: clamp(32px, 3.8vw, 54px); line-height: 1.05; margin: 0 0 .35em; }
+.post-cta p { margin: 0; max-width: 32em; }
+.blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 28px); }
+.post-card {
+  display: flex; flex-direction: column; overflow: hidden;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+  color: inherit; text-decoration: none;
+  transition: transform .45s var(--ease), box-shadow .45s var(--ease);
+}
+.section--paper .post-card { background: var(--cream); }
+.post-card:hover { transform: translateY(-4px); box-shadow: 0 22px 44px -28px rgba(44,45,41,.4); }
+.post-card__img { aspect-ratio: 4 / 3; overflow: hidden; }
+.post-card__img img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s var(--ease); }
+.post-card:hover .post-card__img img { transform: scale(1.04); }
+.post-card__body { flex: 1; display: flex; flex-direction: column; gap: 10px; padding: 22px 24px 26px; }
+.post-card__meta { margin: 0; font-size: 11px; font-weight: 500; letter-spacing: .18em; text-transform: uppercase; opacity: .65; }
+.post-card h3 { margin: 0; font-size: clamp(25px, 2.1vw, 31px); line-height: 1.1; }
+.post-card p { margin: 0; font-size: 15px; line-height: 1.6; }
+.post-card__more { margin-top: auto; padding-top: 8px; display: inline-flex; align-items: center; gap: 8px; font-size: 11.5px; font-weight: 500; letter-spacing: .16em; text-transform: uppercase; }
+.post-card__more svg { width: 18px; height: 18px; }
+
 /* ---------- Duyarlı ---------- */
 @media (max-width: 1080px) {
   .cards { grid-template-columns: repeat(2, 1fr); }
+  .blog-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 900px) {
@@ -840,11 +904,18 @@ a.info:hover { border-color: var(--olive); transform: translateY(-2px); }
   .gallery img:first-child { grid-row: auto; grid-column: span 2; aspect-ratio: 4 / 3; }
   .map { aspect-ratio: 4 / 3.4; }
   .page-hero__fig { display: none; }
+  .post-head { grid-template-columns: 1fr; }
+  .post-head__media { aspect-ratio: 4 / 3; }
+  .post-cta { grid-template-columns: 1fr; }
 }
 @media (max-width: 560px) {
   body { font-size: 15.5px; }
   .cards { grid-template-columns: 1fr; }
   .card { aspect-ratio: 4 / 4.4; }
+  .blog-grid { grid-template-columns: 1fr; }
+  .prose { font-size: 16px; }
+  .prose table { font-size: 14px; }
+  .prose th, .prose td { padding: 10px 8px; }
   .field-row { grid-template-columns: 1fr; }
   .footer-grid { grid-template-columns: 1fr; gap: 28px; }
   .hero::after {

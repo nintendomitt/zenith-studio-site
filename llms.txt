@@ -29,3 +29,12 @@
 - [Eğitmenler ve stüdyo](https://zenithstudio.info/ekip.html)
 - [Fiyatlar](https://zenithstudio.info/fiyatlar.html)
 - [İletişim ve yol tarifi](https://zenithstudio.info/iletisim.html)
+
+## Blog yazıları
+- [Reformer pilates nedir, kimler için uygun?](https://zenithstudio.info/blog/reformer-pilates-nedir.html): Yaylı bir aletin üzerinde yapılan pilates. Aletin parçaları, kimlere uygun olduğu ve ilk derste ne olduğu.
+- [Reformer mı, mat pilates mi? Hangisiyle başlamalı?](https://zenithstudio.info/blog/reformer-mi-mat-mi.html): İkisi de aynı ilkelere dayanır ama deneyim farklıdır. Farkları tek tabloda ve hangisiyle başlayacağına karar vermek için sorular.
+- [Hamile pilatesi: ne zaman başlanır, nelere dikkat edilir?](https://zenithstudio.info/blog/hamile-pilatesi.html): Gebelikte pilatese doktor onayıyla başlanır. Derste neyin değiştiğini, nelere dikkat ettiğimizi ve hangi durumda durduğumuzu anlattık.
+- [Grup pilates mi, birebir pilates mi?](https://zenithstudio.info/blog/grup-mu-birebir-mi.html): Küçük grup mu, tamamen sana göre kurulan birebir ders mi? Farklar, kime hangisinin uyduğu ve ders başı fiyatlar.
+- [İlk pilates dersi: ne giyilir, ne beklenir?](https://zenithstudio.info/blog/ilk-pilates-dersi.html): Ne giyeceğin, yanına ne alacağın, eğitmene ne söyleyeceğin ve ilk derste seni nelerin beklediği.
+- [Haftada kaç gün pilates yapmalı?](https://zenithstudio.info/blog/haftada-kac-gun-pilates.html): Yeni başlayan için gerçekçi bir sıklık, dinlenme günlerinin yeri ve paketlerle örnek bir haftalık plan.
+- [Fonksiyonel antrenman nedir, pilatesten farkı ne?](https://zenithstudio.info/blog/fonksiyonel-antrenman-nedir.html): Günlük hayatta kullandığın hareketleri çalışan antrenman. Temel hareketler, pilatesle farkı ve programı nasıl kurduğumuz.
