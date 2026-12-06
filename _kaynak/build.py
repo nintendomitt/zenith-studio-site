@@ -198,6 +198,11 @@ def head(yol, title, desc, kok="", og_type="website", og_img=None, noindex=False
 </head>"""
 
 
+def ana(kok=""):
+    """Ana sayfa bağlantısı: index.html yerine kanonik kök (/), iç bağlantılar tek adrese gitsin."""
+    return kok or "./"
+
+
 def nav_link(fname, current, kok=""):
     for f, name, *_ in PAGES:
         if f == fname:
@@ -216,7 +221,7 @@ def header(current, kok=""):
       <li>{nav_link("ekip.html", current, kok)}</li>
       <li>{nav_link("fiyatlar.html", current, kok)}</li>
     </ul>
-    <a class="brand" href="{kok}index.html" aria-label="Zénith Studio ana sayfa">{LOGO}</a>
+    <a class="brand" href="{ana(kok)}" aria-label="Zénith Studio ana sayfa">{LOGO}</a>
     <ul class="nav__links nav__links--right">
       <li>{nav_link("iletisim.html", current, kok)}</li>
       <li><a class="btn btn--lime" href="{wa_link()}" target="_blank" rel="noopener">Ders al</a></li>
@@ -225,7 +230,7 @@ def header(current, kok=""):
   </nav>
 </header>
 <div class="mobile-menu" id="mobil-menu">
-  <a href="{kok}index.html"{' aria-current="page"' if current == "index.html" else ""}>Ana sayfa</a>
+  <a href="{ana(kok)}"{' aria-current="page"' if current == "index.html" else ""}>Ana sayfa</a>
   {nav_link("dersler.html", current, kok)}
   {nav_link("ekip.html", current, kok)}
   {nav_link("fiyatlar.html", current, kok)}
@@ -241,7 +246,7 @@ def footer(kok=""):
 <footer class="site-footer">
   <div class="wrap footer-grid">
     <div>
-      <a class="footer-brand" href="{kok}index.html" aria-label="Zénith Studio ana sayfa">{LOGO}</a>
+      <a class="footer-brand" href="{ana(kok)}" aria-label="Zénith Studio ana sayfa">{LOGO}</a>
       <p class="muted">Güzelbahçe'de reformer, mat, hamile pilatesi ve fonksiyonel antrenman.</p>
       <div class="socials">
         <a href="{BILGI['instagram']}" target="_blank" rel="noopener" aria-label="Instagram">{ICON['ig']}</a>
@@ -434,7 +439,7 @@ def yazi_sayfasi(y):
         digerleri.sort(key=lambda z: z["ders"] != ders)
     kartlar = "\n".join(blog_karti(z, "../", "") for z in digerleri[:3])
     return f"""<nav class="crumbs wrap" aria-label="Sayfa yolu">
-  <a href="../index.html">Ana sayfa</a><span aria-hidden="true">/</span>
+  <a href="../">Ana sayfa</a><span aria-hidden="true">/</span>
   <a href="../dersler.html">Dersler</a><span aria-hidden="true">/</span>
   <span aria-current="page">{duz(y['h1'])}</span>
 </nav>
@@ -458,7 +463,7 @@ def yazi_sayfasi(y):
     <div>
       <p class="label">Zénith Studio · Güzelbahçe</p>
       <h2>{cta_h2}</h2>
-      <p>Grupta en fazla 3 kişi ya da birebir. Bize yaz, sana uyan dersi ve saati birlikte seçelim.</p>
+      <p><a href="../">Güzelbahçe'deki pilates stüdyomuzda</a> grupta en fazla 3 kişi ya da birebir çalışıyoruz. Bize yaz, sana uyan dersi ve saati birlikte seçelim.</p>
     </div>
     <div class="btn-row">
       <a class="btn btn--ink" href="{wa_link(mesaj)}" target="_blank" rel="noopener">{ICON['wa']} WhatsApp'tan yaz</a>

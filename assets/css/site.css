@@ -281,9 +281,10 @@ h1 em, h2 em, h3 em, .display em { font-style: italic; }
     linear-gradient(90deg, rgba(30,31,28,.74) 0%, rgba(30,31,28,.5) 46%, rgba(30,31,28,.08) 75%),
     linear-gradient(0deg, rgba(30,31,28,.6) 0%, rgba(30,31,28,0) 55%);
 }
-.hero h1, .hero p, .hero .label { text-shadow: 0 2px 24px rgba(20,20,18,.35); }
+.hero .hero__baslik, .hero p, .hero .label { text-shadow: 0 2px 24px rgba(20,20,18,.35); }
 .hero__inner { padding-block: clamp(48px, 9vw, 110px); }
-.hero h1 { max-width: 9.5em; margin-bottom: .3em; }
+.hero h1.label { line-height: inherit; }
+.hero .hero__baslik { max-width: 9.5em; margin-bottom: .3em; font-size: clamp(48px, 7.4vw, 108px); opacity: 1; }
 .hero p { max-width: 30em; font-size: clamp(16px, 1.3vw, 18px); margin-bottom: 30px; opacity: .92; }
 .hero .btn--line:hover { background: var(--cream); color: var(--ink); border-color: var(--cream); }
 .hero__badge {
@@ -857,6 +858,7 @@ a.info:hover { border-color: var(--olive); transform: translateY(-2px); }
 }
 .post-cta h2 { font-size: clamp(32px, 3.8vw, 54px); line-height: 1.05; margin: 0 0 .35em; }
 .post-cta p { margin: 0; max-width: 32em; }
+.post-cta p a { text-decoration-color: var(--lime-strong); text-decoration-thickness: 2px; text-underline-offset: 3px; }
 .blog-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2vw, 28px); }
 .post-card {
   display: flex; flex-direction: column; overflow: hidden;
